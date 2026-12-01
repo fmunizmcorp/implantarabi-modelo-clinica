@@ -36,6 +36,6 @@ Então ainda não foi personalizado. Abra o Claude Code na web aqui e escreva
 clínica.
 
 ---
-Gerado automaticamente a partir do kit `fmunizmcorp/implantarabi-ia` (versão 0.4.0) por
+Gerado automaticamente a partir do kit `fmunizmcorp/implantarabi-ia` (versão 0.4.1) por
 `ferramentas/kit/exportar_modelo.py`. Não edite à mão: a próxima exportação
 sobrescreve.
